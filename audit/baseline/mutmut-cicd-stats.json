@@ -1,0 +1,11 @@
+{
+    "killed": 507,
+    "survived": 1595,
+    "total": 5199,
+    "no_tests": 3096,
+    "skipped": 0,
+    "suspicious": 0,
+    "timeout": 0,
+    "check_was_interrupted_by_user": 0,
+    "segfault": 0
+}

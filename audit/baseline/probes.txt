@@ -1,0 +1,6 @@
+missing {'H1': 1.0} finite True
+infinite {'H1': nan, 'H2': 0.0} finite False
+negative {'H1': 0.0, 'H2': 1.0} finite True
+selection {"choice":1.9} (0, {'n': 2, 'facts': ['Candidate 1:\nrelation: a new direction (not a revision of any existing hypothesis)\nevidence: no experiments yet\ncontent:\n    A', 'Candidate 2:\nrelation: a new direction (not a revision of any existing hypothesis)\nevidence: no experiments yet\ncontent:\n    B'], 'choice': 0, 'why': '', 'tokens': 123})
+selection {"choice":true} (0, {'n': 2, 'facts': ['Candidate 1:\nrelation: a new direction (not a revision of any existing hypothesis)\nevidence: no experiments yet\ncontent:\n    A', 'Candidate 2:\nrelation: a new direction (not a revision of any existing hypothesis)\nevidence: no experiments yet\ncontent:\n    B'], 'choice': 0, 'why': '', 'tokens': 123})
+selection invalid (0, {'n': 2, 'facts': ['Candidate 1:\nrelation: a new direction (not a revision of any existing hypothesis)\nevidence: no experiments yet\ncontent:\n    A', 'Candidate 2:\nrelation: a new direction (not a revision of any existing hypothesis)\nevidence: no experiments yet\ncontent:\n    B'], 'choice': 0, 'error': "AttributeError: 'NoneType' object has no attribute 'get'"})
